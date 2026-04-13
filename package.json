@@ -1,0 +1,37 @@
+{
+    "name": "flint-grammar",
+    "displayName": "Flint",
+    "description": "TextMate grammar for the Flint programming language",
+    "version": "1.0.0",
+    "publisher": "lucaas-d3v",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lucaas-d3v/fl-grammar"
+    },
+    "engines": {
+        "vscode": "^1.0.0"
+    },
+    "contributes": {
+        "languages": [
+            {
+                "id": "flint",
+                "aliases": [
+                    "Flint",
+                    "flint"
+                ],
+                "extensions": [
+                    ".fl"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "flint",
+                "scopeName": "source.flint",
+                "path": "./syntaxes/flint.tmLanguage.json"
+            }
+        ]
+    }
+}
